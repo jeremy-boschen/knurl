@@ -185,7 +185,7 @@
               "kind": "file",
               "fileName": "download.mp4",
               "contentType": "video/mp4",
-              "filePath": "C:\\Users\\NewtyCoffee\\Downloads\\download.mp4"
+              "filePath": "/path/to/downloads/download.mp4"
             },
             "vxUX6I9I": {
               "id": "vxUX6I9I",
@@ -197,7 +197,7 @@
             }
           },
           "encoding": "multipart",
-          "binaryPath": "C:\\Users\\NewtyCoffee\\Downloads\\response.jpeg",
+          "binaryPath": "/path/to/downloads/response.jpeg",
           "binaryFileName": "response.jpeg",
           "binaryContentType": "application/octet-stream"
         },
@@ -403,7 +403,7 @@
             }
           },
           "encoding": "multipart",
-          "binaryPath": "D:\\projects\\knurl\\docs\\examples\\openapi\\api.github.com.json",
+          "binaryPath": "/path/to/knurl/docs/examples/openapi/api.github.com.json",
           "binaryFileName": "api.github.com.json",
           "binaryContentType": "application/json"
         },
